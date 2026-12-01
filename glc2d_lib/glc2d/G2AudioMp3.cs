@@ -90,6 +90,16 @@ class G2AudioMp3 : IG2Audio
 		_sourceVoice.FlushSourceBuffers();
 	}
 
+	public void SetVolume(float volume)
+	{
+		_sourceVoice.Volume = volume;
+	}
+
+	public float GetVolume()
+	{
+		return _sourceVoice.Volume;
+	}
+
 	public void Dispose()
 	{
 		_sourceVoice.Dispose();

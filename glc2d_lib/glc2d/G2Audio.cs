@@ -12,6 +12,8 @@ interface IG2Audio : IDisposable
 	void Play(bool isLooping = false);
 	bool IsPlaying();
 	void Stop();
+	void SetVolume(float volume);
+	float GetVolume();
 }
 
 class G2Audio : IDisposable
@@ -49,6 +51,16 @@ class G2Audio : IDisposable
 	public void Stop()
 	{
 		_audio.Stop();
+	}
+
+	public void SetVolume(float volume)
+	{
+		_audio.SetVolume(volume);
+	}
+
+	public float GetVolume()
+	{
+		return _audio.GetVolume();
 	}
 
 	public void Dispose()

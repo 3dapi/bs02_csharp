@@ -74,6 +74,16 @@ class G2AudioSound : IG2Audio
 		return _sourceVoice.State.BuffersQueued > 0;
 	}
 
+	public void SetVolume(float volume)
+	{
+		_sourceVoice.Volume = volume;
+	}
+	
+	public float GetVolume()
+	{
+		return _sourceVoice.Volume;
+	}
+
 	public void Stop()
 	{
 		_sourceVoice.Stop();
